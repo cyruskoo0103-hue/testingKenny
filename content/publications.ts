@@ -5,6 +5,8 @@ export type Publication = {
   authors: string;
   venue: string;
   year: number;
+  doi?: string;
+  url?: string;
 };
 
 export const publications: Publication[] = [
